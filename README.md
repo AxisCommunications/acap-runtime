@@ -3,6 +3,14 @@
 <!-- omit in toc -->
 # ACAP Runtime
 
+> [!WARNING]
+> **Archived**
+>
+> This repository is archived and no longer actively maintained.
+> The system prerequisites required to run this application are no longer included in AXIS OS 13.
+> Developers should migrate to the ACAP Native SDK and the current ACAP development workflow
+> to ensure compatibility with newer AXIS OS versions. See more information in [ACAP documentation](https://developer.axis.com/acap/).
+
 [![Lint codebase](https://github.com/AxisCommunications/acap-runtime/actions/workflows/lint.yml/badge.svg)](https://github.com/AxisCommunications/acap-runtime/actions/workflows/lint.yml)
 [![CI/CD](https://github.com/AxisCommunications/acap-runtime/actions/workflows/ci-cd.yml/badge.svg)](https://github.com/AxisCommunications/acap-runtime/actions/workflows/ci-cd.yml)
 [![Proto build](https://github.com/AxisCommunications/acap-runtime/actions/workflows/build-proto-image.yml/badge.svg)](https://github.com/AxisCommunications/acap-runtime/actions/workflows/build-proto-image.yml)
